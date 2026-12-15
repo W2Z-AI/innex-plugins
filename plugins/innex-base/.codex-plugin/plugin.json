@@ -1,0 +1,36 @@
+{
+  "name": "innex-base",
+  "version": "1.0.0",
+  "description": "Innex Base: TikTok, YouTube and Instagram creator data for your AI assistant. Search creators, find look-alikes, check engagement and growth.",
+  "author": {
+    "name": "Innex",
+    "url": "https://innexai.ai/"
+  },
+  "homepage": "https://base.innexai.ai/",
+  "repository": "https://github.com/W2Z-AI/innex-plugins",
+  "license": "MIT",
+  "keywords": [
+    "innex",
+    "influencer",
+    "creator",
+    "tiktok",
+    "youtube",
+    "instagram",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Innex Base",
+    "shortDescription": "Influencer data for TikTok, YouTube, Instagram",
+    "longDescription": "Live creator data from Innex Base: search TikTok, YouTube and Instagram creators by niche, country and audience size, find look-alikes, and check a creator's engagement, growth and recent posts. Sign in once in your browser; searches use Innex Base Credit.",
+    "developerName": "Innex",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://base.innexai.ai/",
+    "privacyPolicyURL": "https://innexai.ai/privacy",
+    "termsOfServiceURL": "https://innexai.ai/terms"
+  }
+}

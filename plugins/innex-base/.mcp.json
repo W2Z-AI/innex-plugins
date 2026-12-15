@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "innex-base": {
+      "type": "http",
+      "url": "https://base.innexai.ai/mcp",
+      "oauth_resource": "https://base.innexai.ai/mcp"
+    }
+  }
+}

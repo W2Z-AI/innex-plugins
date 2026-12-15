@@ -1,0 +1,20 @@
+{
+  "name": "innex-plugins",
+  "interface": {
+    "displayName": "Innex"
+  },
+  "plugins": [
+    {
+      "name": "innex-base",
+      "source": {
+        "source": "local",
+        "path": "./plugins/innex-base"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Marketing"
+    }
+  ]
+}

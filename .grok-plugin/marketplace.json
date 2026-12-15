@@ -1,0 +1,15 @@
+{
+  "name": "innex-plugins",
+  "description": "Innex plugins for AI assistants: Innex Base (influencer data).",
+  "owner": {
+    "name": "Innex"
+  },
+  "plugins": [
+    {
+      "name": "innex-base",
+      "version": "1.0.0",
+      "description": "Innex Base: TikTok, YouTube and Instagram creator data for your AI assistant.",
+      "source": "./plugins/innex-base"
+    }
+  ]
+}

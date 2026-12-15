@@ -1,0 +1,22 @@
+{
+  "name": "innex-plugins",
+  "description": "Innex plugins for AI assistants: Innex Base (influencer data).",
+  "owner": {
+    "name": "Innex",
+    "url": "https://innexai.ai/"
+  },
+  "plugins": [
+    {
+      "name": "innex-base",
+      "version": "1.0.0",
+      "description": "Innex Base: TikTok, YouTube and Instagram creator data for your AI assistant.",
+      "author": {
+        "name": "Innex"
+      },
+      "homepage": "https://innexai.ai/",
+      "repository": "https://github.com/W2Z-AI/innex-plugins",
+      "category": "productivity",
+      "source": "./plugins/innex-base"
+    }
+  ]
+}
