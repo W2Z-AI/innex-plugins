@@ -1,6 +1,6 @@
 ---
 name: innex-base
-description: Use when the user wants TikTok, YouTube or Instagram creator (influencer) data from Innex Base - find creators by niche, country, follower or view range; find look-alikes of a creator; vet a creator's audience, engagement, growth and recent posts; track followers or one post's views over time; or check the Innex Base Credit balance. Also for Chinese requests such as 找红人、找达人、找博主、找 KOL、相似红人、红人背调、粉丝增长、互动率、帖子数据、Innex Base 额度或余额. Works through the innex-base MCP tools (tiktok_*, youtube_*, instagram_*, get_account_usage).
+description: Use when the user wants TikTok, YouTube or Instagram creator (influencer) data from Innex Base - find creators by niche, country, follower or view range; find look-alikes of a creator; vet a creator's audience, engagement, growth and recent posts; track followers or one post's views over time; or check the Innex Base Credit balance. Also for Chinese requests such as 找红人、找达人、找博主、找 KOL、相似红人、红人背调、粉丝增长、互动率、帖子数据、Innex Base 额度或余额. Works through the innex-base MCP tools (search_creators, get_creator and the other data tools, each with a platform argument, plus get_account_usage).
 ---
 
 # Innex Base
@@ -18,7 +18,7 @@ Reply in the user's language. Talk in plain words ("connect Innex Base", "sign i
 
 ## Connection and sign-in
 
-- If your tools include `innex-base` tools (for example `tiktok_search_creators`, possibly shown with a prefix such as `mcp__plugin_innex-base_innex-base__`), you are connected.
+- If your tools include `innex-base` tools (for example `search_creators`, possibly shown with a prefix such as `mcp__plugin_innex-base_innex-base__`), you are connected.
 - If the server is listed but needs sign-in, or a tool call reports that authorization is required: tell the user once how to sign in in their client, then wait for them to say they are done.
   - Claude Code: type `/mcp`, choose `innex-base`, then Authenticate.
   - Codex: the desktop app shows a connect prompt for the plugin; in a terminal run `codex mcp login innex-base`.
@@ -31,7 +31,7 @@ Reply in the user's language. Talk in plain words ("connect Innex Base", "sign i
 
 ## Tools
 
-Eleven tools per platform, named `<platform>_<tool>` with platform `tiktok`, `youtube` or `instagram`, plus the free `get_account_usage`. Credit figures are December 2026 list prices; the current prices are in each operation's `x-credit-cost` in https://base.innexai.ai/openapi.json.
+Eleven data tools, each with a required `platform` argument (`tiktok`, `youtube` or `instagram`), plus the free `get_account_usage`. Credit figures are December 2026 list prices; the current prices are in each operation's `x-credit-cost` in https://base.innexai.ai/openapi.json.
 
 | Tool | What it does | Credit |
 |---|---|---|
@@ -56,7 +56,7 @@ Eleven tools per platform, named `<platform>_<tool>` with platform `tiktok`, `yo
 
 ## Recipes
 
-**Find creators by criteria** ("US home-baking TikTok creators, 10k-500k followers"): call `tiktok_search_creators` with `query` (what they make, any language) and optional `countries` (two-letter codes such as `["US"]`), `min_followers`, `max_followers`, `min_median_views`, `max_median_views`, `published_within_days`, `limit` (max 50). Each result already has a full profile; do not call `get_creator` per result. A page costs 50 whatever the `limit`, so for N creators set `limit` to 50 and fetch ceil(N/50) pages, copying `next_cursor` into `cursor`. Search matches content meaning, not account names; use `find_creator` for a named account. On an empty result, relax one filter and retry once or twice, not ten times.
+**Find creators by criteria** ("US home-baking TikTok creators, 10k-500k followers"): call `search_creators` with `platform: "tiktok"`, `query` (what they make, any language) and optional `countries` (two-letter codes such as `["US"]`), `min_followers`, `max_followers`, `min_median_views`, `max_median_views`, `published_within_days`, `limit` (max 50). Each result already has a full profile; do not call `get_creator` per result. A page costs 50 whatever the `limit`, so for N creators set `limit` to 50 and fetch ceil(N/50) pages, copying `next_cursor` into `cursor`. Search matches content meaning, not account names; use `find_creator` for a named account. On an empty result, relax one filter and retry once or twice, not ten times.
 
 **Find look-alikes**: `find_creator` for the seed's `id` (skip if you have it), then `find_similar_creators` with `ids` (1-10) and the same optional filters, `limit` up to 100 for the same price. A creator found live (`source` = `live`) is not yet in the look-alike index and returns not found (free): say the creator is too new for look-alikes and suggest another seed.
 
