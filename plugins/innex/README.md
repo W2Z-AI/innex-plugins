@@ -4,7 +4,7 @@ Innex lets your AI assistant work in your own Innex account: search creators, an
 
 The plugin adds two things:
 
-- the Innex remote MCP server, `https://api.innexai.ai/mcp`;
+- the Innex remote MCP server, `https://backend.dev.innex.w2z.ai/mcp`;
 - the `innex` Skill, which tells the assistant how to use the tools well and which ones spend points.
 
 Sign in once in your browser (email code), choose the team the assistant may use, and click Allow; no key goes into the chat. Creator searches and first-time creator profile views use your Innex points, as in the web app.

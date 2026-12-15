@@ -2,8 +2,8 @@
   "mcpServers": {
     "innex": {
       "type": "http",
-      "url": "https://api.innexai.ai/mcp",
-      "oauth_resource": "https://api.innexai.ai/mcp"
+      "url": "https://backend.dev.innex.w2z.ai/mcp",
+      "oauth_resource": "https://backend.dev.innex.w2z.ai/mcp"
     }
   }
 }
