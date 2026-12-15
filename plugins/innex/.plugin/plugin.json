@@ -1,0 +1,19 @@
+{
+  "name": "innex",
+  "version": "0.1.0",
+  "description": "Innex: work in your own Innex account from your AI assistant. Search creators and look up campaigns, rosters, contacts and files.",
+  "author": {
+    "name": "Innex",
+    "url": "https://innexai.ai/"
+  },
+  "homepage": "https://innexai.ai/",
+  "repository": "https://github.com/W2Z-AI/innex-plugins",
+  "license": "MIT",
+  "keywords": [
+    "innex",
+    "influencer-marketing",
+    "campaign",
+    "creator",
+    "mcp"
+  ]
+}
