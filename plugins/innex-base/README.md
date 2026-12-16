@@ -4,7 +4,7 @@ Innex Base gives your AI assistant live creator data for TikTok, YouTube and Ins
 
 The plugin adds two things:
 
-- the Innex Base remote MCP server, `https://base.innexai.ai/mcp`;
+- the Innex Base remote MCP server, `https://hub.dev.innex.w2z.ai/mcp`;
 - the `innex-base` Skill, which tells the assistant how to use the tools well and what each call costs.
 
 Sign-in happens in your browser (email code, then Allow); no API key goes into the chat. Data calls use Innex Base Credit; a new account gets free trial Credit, and the balance and top-up are at https://base.innexai.ai/billing.
