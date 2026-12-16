@@ -1,7 +1,7 @@
 {
   "name": "innex",
   "version": "0.1.0",
-  "description": "Innex: work in your own Innex account from your AI assistant. Search creators and look up campaigns, rosters, contacts and files.",
+  "description": "Innex: work in your own Innex account from your AI assistant. Search creators, manage campaigns, rosters, contacts, files and mail drafts, and send email.",
   "author": {
     "name": "Innex",
     "url": "https://innexai.ai/"
@@ -21,11 +21,12 @@
   "interface": {
     "displayName": "Innex",
     "shortDescription": "Your Innex influencer-marketing workspace",
-    "longDescription": "Connect your AI assistant to your Innex account: search creators, and look up your campaigns, campaign rosters, contacts and files in the team you choose at sign-in. Read-only for now; sending email and changes stay in Innex.",
+    "longDescription": "Connect your AI assistant to your Innex account: search creators, and read and change your campaigns, campaign rosters, contacts, products, files and mail drafts in the team you choose at sign-in. It acts as you, so it can also send email for real; a sent email cannot be recalled.",
     "developerName": "Innex",
     "category": "Business & Operations",
     "capabilities": [
-      "Read"
+      "Read",
+      "Write"
     ],
     "websiteURL": "https://innexai.ai/",
     "privacyPolicyURL": "https://innexai.ai/privacy",

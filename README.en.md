@@ -5,7 +5,7 @@
 Put Innex into your own AI assistant. Once installed, ask in plain language, for example "Find 20 US home-baking creators on TikTok with 10K to 500K followers", and the assistant uses Innex data to get it done.
 
 - **Innex Base** (`innex-base`): TikTok, YouTube and Instagram creator data. Find creators by niche, country and audience size, find look-alikes, check engagement, follower growth and post performance. Calls spend Innex Base Credit; new accounts get trial Credit.
-- **Innex** (`innex`): look up creators, campaigns, campaign rosters, contacts and files in your own Innex account (read-only for now; sending email and changes stay in Innex). Creator searches and first-time profile views spend Innex points, as in the web app.
+- **Innex** (`innex`): work in your own Innex account the way you do in the web app: search creators, and read and change campaigns, rosters, contacts, products, files and mail drafts. It can also send email for real, and a sent email cannot be recalled. Creator searches and first-time profile views spend Innex points, as in the web app.
 
 A plugin is a remote data connection plus a usage guide (a Skill) that tells the assistant how to use it well. You sign in once in your browser and click Allow, with no key to copy.
 

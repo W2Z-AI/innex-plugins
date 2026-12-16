@@ -1,6 +1,6 @@
 # Innex plugin
 
-Innex lets your AI assistant work in your own Innex account: search creators, and look up your campaigns, campaign rosters, contacts and files. It is read-only for now; sending email and other changes stay in the Innex web app.
+Innex lets your AI assistant work in your own Innex account: search creators, and read and change your campaigns, campaign rosters, contacts, products, files and mail drafts, as you would in the web app. It acts as you, so it can also send email for real; a sent email cannot be recalled.
 
 The plugin adds two things:
 
