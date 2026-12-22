@@ -5,7 +5,7 @@
 Put Innex into your own AI assistant. Once installed, ask in plain language, for example "Find 20 US home-baking creators on TikTok with 10K to 500K followers", and the assistant uses Innex data to get it done.
 
 - **Innex Base** (`innex-base`): TikTok, YouTube and Instagram creator data. Find creators by niche, country and audience size, find look-alikes, check engagement, follower growth and post performance. Calls spend Innex Base Credit; new accounts get trial Credit.
-- **Innex**: look up creators, campaigns and contacts in your own Innex account. Coming soon.
+- **Innex** (`innex`): work in your own Innex account the way you do in the web app: search creators, and read and change campaigns, rosters, contacts, products, files and mail drafts. It can also send email for real, and a sent email cannot be recalled. Creator searches and first-time profile views spend Innex points, as in the web app.
 
 A plugin is a remote data connection plus a usage guide (a Skill) that tells the assistant how to use it well. You sign in once in your browser and click Allow, with no key to copy.
 
@@ -78,6 +78,23 @@ Or do it yourself: add the marketplace `W2Z-AI/innex-plugins` on the plugin page
 ```
 Please read https://innexai.ai/help/plugins-other.md and install the Innex Base plugin for me as its "Innex Base plugin" section describes. Tell me when I need to sign in.
 ```
+
+## Install the Innex plugin
+
+Same as above with the plugin name `innex` in place of `innex-base`, and "Innex plugin" in place of "Innex Base plugin" in the sentence. For example:
+
+| Assistant | Command |
+| --- | --- |
+| Claude Code | `claude plugin install innex --marketplace W2Z-AI/innex-plugins` |
+| Codex | `codex plugin marketplace add W2Z-AI/innex-plugins && codex plugin add innex@innex-plugins` |
+| Grok Build | `grok plugin install W2Z-AI/innex-plugins#plugins/innex --trust` |
+| WorkBuddy | Add the marketplace `W2Z-AI/innex-plugins` on the plugin page and install `innex` |
+
+```
+Please read https://innexai.ai/help/plugins-claude-code.md and install the Innex plugin for me as its "Innex plugin" section describes. Tell me when I need to sign in.
+```
+
+At sign-in, pick the team the assistant may use, then click Allow. The assistant can reach only that team; to switch, sign in again and pick another.
 
 ## Sign in
 

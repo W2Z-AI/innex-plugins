@@ -31,6 +31,8 @@
     ],
     "websiteURL": "https://base.innexai.ai/",
     "privacyPolicyURL": "https://innexai.ai/privacy",
-    "termsOfServiceURL": "https://innexai.ai/terms"
+    "termsOfServiceURL": "https://innexai.ai/terms",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
   }
 }
