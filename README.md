@@ -5,7 +5,7 @@
 把 Innex 装进你自己的 AI 助手。装好后直接用一句话提需求，例如「找 20 个美国做家庭烘焙的 TikTok 红人，粉丝 1 万到 50 万」，助手调用 Innex 的数据完成。
 
 - **Innex Base**（`innex-base`）：TikTok、YouTube、Instagram 红人数据。按类目、国家、粉丝量找红人，找相似红人，看互动率、粉丝增长和帖子表现。按次扣 Innex Base 的 Credit，新账号送试用额度。
-- **Innex**：在你自己的 Innex 账号里查博主、营销活动和联系人，即将推出。
+- **Innex**（`innex`）：以你本人的身份在自己的 Innex 账号里做事，网页里能做的大部分都能做：查博主，查看和修改营销活动、活动名单、我的博主、产品、文件和邮件草稿。也能真实发信，发出后不能撤回。搜索博主和第一次查看博主详情扣 Innex 点数，和网页上一样。
 
 插件 = 远程数据连接 + 一份告诉助手怎么用好它的使用说明（Skill）。第一次用时在浏览器里登录、点「同意」，不用复制任何 Key。
 
@@ -78,6 +78,23 @@ grok plugin install W2Z-AI/innex-plugins#plugins/innex-base --trust
 ```
 请阅读 https://innexai.ai/zh/help/plugins-other.md ，按其中「Innex Base 插件」一节为我安装 Innex Base 插件，需要我登录时告诉我怎么做。
 ```
+
+## 安装 Innex 插件
+
+做法和上面一样，把插件名 `innex-base` 换成 `innex`，提示词里的「Innex Base 插件」换成「Innex 插件」。例如：
+
+| 平台 | 命令 |
+| --- | --- |
+| Claude Code | `claude plugin install innex --marketplace W2Z-AI/innex-plugins` |
+| Codex | `codex plugin marketplace add W2Z-AI/innex-plugins && codex plugin add innex@innex-plugins` |
+| Grok Build | `grok plugin install W2Z-AI/innex-plugins#plugins/innex --trust` |
+| WorkBuddy | 插件页添加市场 `W2Z-AI/innex-plugins`，安装 `innex` |
+
+```
+请阅读 https://innexai.ai/zh/help/plugins-claude-code.md ，按其中「Innex 插件」一节为我安装 Innex 插件，需要我登录时告诉我怎么做。
+```
+
+登录时在授权页选好允许助手使用的团队，再点「允许」。助手只能访问这个团队；要换团队，重新登录一次再选。
 
 ## 登录
 
