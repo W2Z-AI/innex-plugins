@@ -7,8 +7,8 @@
   "plugins": [
     {
       "name": "innex-base",
-      "version": "1.0.0",
-      "description": "Innex Base: TikTok, YouTube and Instagram creator data for your AI assistant.",
+      "version": "1.1.0",
+      "description": "Innex Base: TikTok, YouTube, Instagram and X creator data for your AI assistant.",
       "source": "./plugins/innex-base"
     },
     {

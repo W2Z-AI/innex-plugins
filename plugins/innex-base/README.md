@@ -1,6 +1,6 @@
 # Innex Base plugin
 
-Innex Base gives your AI assistant live creator data for TikTok, YouTube and Instagram. Ask in plain language, for example "find 20 US home-baking creators on TikTok with 10k to 500k followers", and the assistant searches creators, finds look-alikes, checks engagement, growth and recent posts, and returns a short list.
+Innex Base gives your AI assistant live creator data for TikTok, YouTube, Instagram and X. Ask in plain language, for example "find 20 US home-baking creators on TikTok with 10k to 500k followers", and the assistant searches creators, finds look-alikes, checks engagement, growth and recent posts, and returns a short list.
 
 The plugin adds two things:
 
