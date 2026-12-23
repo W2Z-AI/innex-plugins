@@ -20,7 +20,7 @@ Pick either way for your assistant: **send it the sentence** and let it install 
 Sentence:
 
 ```
-Please read https://innexai.ai/help/plugins-claude-code.md and install the Innex Base plugin for me as its "Innex Base plugin" section describes. Tell me when I need to sign in.
+Please read https://innexai.ai/help/plugins-base.md and install the Innex Base plugin for me as its "Claude Code" section describes. Tell me when I need to sign in.
 ```
 
 Command:
@@ -36,7 +36,7 @@ Then type `/reload-plugins` in Claude Code, type `/mcp`, choose `innex-base` and
 Sentence:
 
 ```
-Please read https://innexai.ai/help/plugins-codex.md and install the Innex Base plugin for me as its "Innex Base plugin" section describes. Tell me when I need to sign in.
+Please read https://innexai.ai/help/plugins-base.md and install the Innex Base plugin for me as its "Codex" section describes. Tell me when I need to sign in.
 ```
 
 Command:
@@ -52,7 +52,7 @@ Then sign in: in the desktop app, click connect on the plugin page; in a termina
 Sentence:
 
 ```
-Please read https://innexai.ai/help/plugins-grok-build.md and install the Innex Base plugin for me as its "Innex Base plugin" section describes. Tell me when I need to sign in.
+Please read https://innexai.ai/help/plugins-base.md and install the Innex Base plugin for me as its "Grok Build" section describes. Tell me when I need to sign in.
 ```
 
 Command:
@@ -68,20 +68,20 @@ Then reopen Grok Build, type `/mcps`, choose `innex-base` and press `i` to sign 
 Sentence:
 
 ```
-Please read https://innexai.ai/help/plugins-workbuddy.md and install the Innex Base plugin for me as its "Innex Base plugin" section describes. Tell me when I need to sign in.
+Please read https://innexai.ai/help/plugins-base.md and set up Innex Base for me as its "WorkBuddy" section describes. Tell me when I need to sign in.
 ```
 
-Or do it yourself: add the marketplace `W2Z-AI/innex-plugins` on the plugin page and install `innex-base`. Restart WorkBuddy, open 专家·技能·连接器 (Experts, skills, connectors) → 连接器 (Connectors) → 自定义连接器 (Custom connectors), find `innex-base` and click 连接 (Connect). [Step-by-step guide](https://innexai.ai/help/plugins-workbuddy)
+Or do it yourself: add the marketplace `W2Z-AI/innex-plugins` on the plugin page and install `innex-base`. Restart WorkBuddy, open 专家·技能·连接器 (Experts, skills, connectors) → 连接器 (Connectors) → 自定义连接器 (Custom connectors), find `innex-base` and click 连接 (Connect). [Step-by-step guide](https://innexai.ai/help/plugins-base)
 
 ### Other AI assistants
 
 ```
-Please read https://innexai.ai/help/plugins-other.md and install the Innex Base plugin for me as its "Innex Base plugin" section describes. Tell me when I need to sign in.
+Please read https://innexai.ai/help/plugins-base.md and install the Innex Base plugin for me as its "Other assistants" section describes. Tell me when I need to sign in.
 ```
 
 ## Install the Innex plugin
 
-Same as above with the plugin name `innex` in place of `innex-base`, and "Innex plugin" in place of "Innex Base plugin" in the sentence. For example:
+Same as above with the plugin name `innex` in place of `innex-base`, and `plugins-innex.md` in place of `plugins-base.md` and "Innex" in place of "Innex Base" in the sentence. For example:
 
 | Assistant | Command |
 | --- | --- |
@@ -91,7 +91,7 @@ Same as above with the plugin name `innex` in place of `innex-base`, and "Innex 
 | WorkBuddy | Add the marketplace `W2Z-AI/innex-plugins` on the plugin page and install `innex` |
 
 ```
-Please read https://innexai.ai/help/plugins-claude-code.md and install the Innex plugin for me as its "Innex plugin" section describes. Tell me when I need to sign in.
+Please read https://innexai.ai/help/plugins-innex.md and install the Innex plugin for me as its "Claude Code" section describes. Tell me when I need to sign in.
 ```
 
 At sign-in, pick the team the assistant may use, then click Allow. The assistant can reach only that team; to switch, sign in again and pick another.

@@ -20,7 +20,7 @@
 提示词：
 
 ```
-请阅读 https://innexai.ai/zh/help/plugins-claude-code.md ，按其中「Innex Base 插件」一节为我安装 Innex Base 插件，需要我登录时告诉我怎么做。
+请阅读 https://innexai.ai/zh/help/plugins-base.md ，按其中「Claude Code」一节为我安装 Innex Base 插件，需要我登录时告诉我怎么做。
 ```
 
 命令：
@@ -36,7 +36,7 @@ claude plugin install innex-base --marketplace W2Z-AI/innex-plugins
 提示词：
 
 ```
-请阅读 https://innexai.ai/zh/help/plugins-codex.md ，按其中「Innex Base 插件」一节为我安装 Innex Base 插件，需要我登录时告诉我怎么做。
+请阅读 https://innexai.ai/zh/help/plugins-base.md ，按其中「Codex」一节为我安装 Innex Base 插件，需要我登录时告诉我怎么做。
 ```
 
 命令：
@@ -52,7 +52,7 @@ codex plugin marketplace add W2Z-AI/innex-plugins && codex plugin add innex-base
 提示词：
 
 ```
-请阅读 https://innexai.ai/zh/help/plugins-grok-build.md ，按其中「Innex Base 插件」一节为我安装 Innex Base 插件，需要我登录时告诉我怎么做。
+请阅读 https://innexai.ai/zh/help/plugins-base.md ，按其中「Grok Build」一节为我安装 Innex Base 插件，需要我登录时告诉我怎么做。
 ```
 
 命令：
@@ -68,20 +68,20 @@ grok plugin install W2Z-AI/innex-plugins#plugins/innex-base --trust
 提示词：
 
 ```
-请阅读 https://innexai.ai/zh/help/plugins-workbuddy.md ，按其中「Innex Base 插件」一节为我安装 Innex Base 插件，需要我登录时告诉我怎么做。
+请阅读 https://innexai.ai/zh/help/plugins-base.md ，按其中「WorkBuddy」一节为我配置 Innex Base，需要我登录时告诉我怎么做。
 ```
 
-也可以自己装：在插件页添加市场 `W2Z-AI/innex-plugins`，安装 `innex-base`。装完重启 WorkBuddy，到「专家·技能·连接器 → 连接器 → 自定义连接器」，找到 `innex-base` 点「连接」。[图文步骤](https://innexai.ai/zh/help/plugins-workbuddy)
+也可以自己装：在插件页添加市场 `W2Z-AI/innex-plugins`，安装 `innex-base`。装完重启 WorkBuddy，到「专家·技能·连接器 → 连接器 → 自定义连接器」，找到 `innex-base` 点「连接」。[图文步骤](https://innexai.ai/zh/help/plugins-base)
 
 ### 其他 AI 助手
 
 ```
-请阅读 https://innexai.ai/zh/help/plugins-other.md ，按其中「Innex Base 插件」一节为我安装 Innex Base 插件，需要我登录时告诉我怎么做。
+请阅读 https://innexai.ai/zh/help/plugins-base.md ，按其中「其他助手」一节为我安装 Innex Base 插件，需要我登录时告诉我怎么做。
 ```
 
 ## 安装 Innex 插件
 
-做法和上面一样，把插件名 `innex-base` 换成 `innex`，提示词里的「Innex Base 插件」换成「Innex 插件」。例如：
+做法和上面一样，把插件名 `innex-base` 换成 `innex`，提示词里的 `plugins-base.md` 换成 `plugins-innex.md`、「Innex Base」换成「Innex」。例如：
 
 | 平台 | 命令 |
 | --- | --- |
@@ -91,7 +91,7 @@ grok plugin install W2Z-AI/innex-plugins#plugins/innex-base --trust
 | WorkBuddy | 插件页添加市场 `W2Z-AI/innex-plugins`，安装 `innex` |
 
 ```
-请阅读 https://innexai.ai/zh/help/plugins-claude-code.md ，按其中「Innex 插件」一节为我安装 Innex 插件，需要我登录时告诉我怎么做。
+请阅读 https://innexai.ai/zh/help/plugins-innex.md ，按其中「Claude Code」一节为我安装 Innex 插件，需要我登录时告诉我怎么做。
 ```
 
 登录时在授权页选好允许助手使用的团队，再点「允许」。助手只能访问这个团队；要换团队，重新登录一次再选。
