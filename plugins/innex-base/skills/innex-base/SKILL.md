@@ -51,11 +51,11 @@ Twelve data tools, each with a required `platform` argument (`tiktok`, `youtube`
 
 - IDs are the platform's own: TikTok, Instagram and X use digit strings (X: the numeric user ID and post ID, not the @handle); YouTube creators are `UC...` channel IDs and YouTube posts are 11-character video IDs. Turn handles and links into IDs with `find_creator` first.
 - `find_creator` and `get_creator` return the same profile; once you have one, do not call the other.
-- `find_creator` / `get_creator`: 10 if the creator is in the library; 50 if fetched live from the platform (10 if a live lookup in the last 7 days cached them); 25 if a live fetch found nobody. Live lookups are limited to 100 per account per UTC day.
+- `find_creator` / `get_creator`: 10, whether the creator is in the library or fetched live from the platform; 5 if a live fetch found nobody. Live lookups are limited to 100 per account per UTC day.
 - The two history tools charge by the daily points returned: 1 Credit per 3 points, at least 10, at most 60. Estimate `days` / 3 rounded up, at least 10 (90 days: at most 30). More than 180 days is refused, free.
 - `get_creator_email`: 100 only when at least one email comes back. An empty list and a creator not in the library are free. The same creator is charged again on every call. An account can buy 1,000 per calendar month (UTC).
 - X differs: no live lookup (a creator not in the library is not found, free), no `find_similar_creators` (free 422), and in post numbers comments = replies, shares = reposts, saves = bookmarks. An X creator's `likes`, `views` and usually `country` are null: unknown, not 0.
-- Only successful calls with data are charged. Empty results and errors are free, except the 25 above.
+- Only successful calls with data are charged. Empty results and errors are free, except the 5 above.
 - US$1 = 1,000 Credit, so 10 Credit = $0.01 and 50 Credit = $0.05.
 
 ## Recipes
