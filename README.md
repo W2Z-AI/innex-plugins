@@ -94,7 +94,7 @@ grok plugin install W2Z-AI/innex-plugins#plugins/innex-base --trust
 请阅读 https://innexai.ai/zh/help/plugins-innex.md ，按其中「Claude Code」一节为我安装 Innex 插件，需要我登录时告诉我怎么做。
 ```
 
-登录时在授权页选好允许助手使用的团队，再点「允许」。助手只能访问这个团队；要换团队，重新登录一次再选。
+登录时在授权页选好允许助手使用的团队，再点「允许」。助手一次只在一个团队里工作；想换到你的另一个团队，让它切换，或者重新登录一次再选。
 
 ## 登录
 

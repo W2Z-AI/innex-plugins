@@ -5,7 +5,7 @@ description: Use when the user wants to look something up or change something in
 
 # Innex
 
-The `innex` MCP server lets you work in the user's own Innex account: creators on YouTube, TikTok, Instagram and X, campaigns (营销活动) and their creator rosters, contacts (我的博主), products, files and mail. It acts as the signed-in user, in the one team chosen at sign-in, with the same data and team permissions as the Innex web app (https://app.innexai.ai).
+The `innex` MCP server lets you work in the user's own Innex account: creators on YouTube, TikTok, Instagram and X, campaigns (营销活动) and their creator rosters, contacts (我的博主), products, files and mail. It acts as the signed-in user, in one team at a time (chosen at sign-in, `workspace_use` switches it), with the same data and team permissions as the Innex web app (https://app.innexai.ai).
 
 You are the user here: you can do most of what they can do in the web app, including sending email for real.
 
@@ -38,16 +38,16 @@ Read tools (free unless noted): `account_status`, `workspace_list`, `team_member
 Write tools, by what they change:
 
 - Account: `workspace_use` (switch team), `settings_update`.
-- Creators: `creator_saved` (save to My creators), `creator_exclusion`, `creator_unlock` (reveals an email; uses the allowance).
+- Creators: `creator_saved` (save to My creators), `creator_exclusion`, `creator_unlock` (reveals an email; uses the allowance unless the team already unlocked it).
 - Campaigns: `campaign_create`, `campaign_update`, `campaign_delete`, `campaign_members`, `roster_update`; plans: `plan_update`, `plan_finalize`, `plan_delete`.
-- Contacts and products: `contact_save`, `contact_delete`, `note_write`, `product_save`, `product_delete`.
+- Contacts and products: `contact_save`, `contact_delete`, `note_write`, `product_save` (a new product without `ai_insights` gets AI selling points in the background, which uses the allowance), `product_delete`.
 - Files: `file_save`, `file_trash`, `file_link`.
-- Mail: `draft_save` writes a draft; `draft_send` sends it.
+- Mail: `draft_save` writes a draft; `draft_send` sends it and may use the allowance, like a send in Innex.
 - Innex Agent: `agent_send` gives a message to the user's own Innex Agent (uses the allowance); `agent_read` reads its replies (free).
 
 ## How to use them well
 
-- Start with `account_status` when you do not know which team you are in, or the user asks about the plan or the allowance. To work in another team the user connects again and picks it; `workspace_list` only shows the teams.
+- Start with `account_status` when you do not know which team you are in, or the user asks about the plan or the allowance. To work in another of their teams, take its `team_id` from `workspace_list` and call `workspace_use`; the web app stays in its own team.
 - IDs come from earlier results; never make them up. `creator_id` (for example `tiktok:123`) comes from `creator_search` or `roster_list`; `campaign_id` from `campaign_list`; `contact_id` from `contact_list`.
 - Look in the user's own data before searching: for "the creators in my spring campaign" use `campaign_list` then `roster_list`; for "do I already know this creator" use `contact_list` with `query`. These are free.
 - `creator_search`: one `platform` per call (`youtube` by default, also `tiktok`, `instagram`, `x`); `query` describes the content (for example `budget travel vlog`); `country` takes uppercase ISO 3166-1 alpha-2 codes such as `["US", "GB"]`, not names; `min_followers` / `max_followers`; `min_median_views`; `published_within_days` for creators still posting; `include_unknown_country` to add those whose country is not known; `limit` up to 50. Followers, country, views and last post filter only through their own arguments, not when written in `query`. With `campaign_id` it searches for that campaign's brief, and `query` may then be empty. For more of the same kind page with `next_cursor` into `cursor` and keep the other arguments; every page uses the allowance.
@@ -65,8 +65,8 @@ Write tools, by what they change:
 
 ## Allowance
 
-- Searches, first views of creators, unlocks and messages to the Innex Agent use the allowance (额度) of the user's Innex plan. Before many of them, say so and roughly how many you plan. Do not say how much one uses, and call it the allowance, not points or credits.
-- `points_exhausted` or `search_limit_reached`: stop and do not retry. Tell the user the allowance is used up; the error message carries the link to the plan page, pass it on. Do not push upgrades or buy anything for them.
+- Searches, first views of creators, unlocks and messages to the Innex Agent use the allowance (额度) of the user's Innex plan; a new product and a sent email may too. Before many of them, say so and roughly how many you plan. Do not say how much one uses, and call it the allowance, not points or credits.
+- `points_exhausted`: the plan's allowance is used up. `search_limit_reached`: the Free plan's own limit on searching is reached; what needs no search still works. Either way stop, do not retry, tell the user which one it is and pass on the link to the plan page from the error message. Do not push upgrades or buy anything for them.
 
 ## When a call fails
 

@@ -94,7 +94,7 @@ Same as above with the plugin name `innex` in place of `innex-base`, and `plugin
 Please read https://innexai.ai/help/plugins-innex.md and install the Innex plugin for me as its "Claude Code" section describes. Tell me when I need to sign in.
 ```
 
-At sign-in, pick the team the assistant may use, then click Allow. The assistant can reach only that team; to switch, sign in again and pick another.
+At sign-in, pick the team the assistant may use, then click Allow. The assistant works in one team at a time; to use another of your teams, ask it to switch, or sign in again and pick that one.
 
 ## Sign in
 
