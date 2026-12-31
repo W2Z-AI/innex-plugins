@@ -5,7 +5,7 @@
 Put Innex into your own AI assistant. Once installed, ask in plain language, for example "Find 20 US home-baking creators on TikTok with 10K to 500K followers", and the assistant uses Innex data to get it done.
 
 - **Innex Base** (`innex-base`): TikTok, YouTube, Instagram and X creator data. Find creators by niche, country and audience size, find look-alikes, check engagement, follower growth and post performance, and get contact emails. Calls spend Innex Base Credit; new accounts get trial Credit.
-- **Innex** (`innex`): work in your own Innex account the way you do in the web app: search creators, and read and change campaigns, rosters, contacts, products, files and mail drafts. It can also send email for real, and a sent email cannot be recalled. Creator searches and first-time profile views spend Innex points, as in the web app.
+- **Innex** (`innex`): work in your own Innex account the way you do in the web app: search creators, and read and change campaigns, rosters, contacts, products, files and mail drafts. It can also send email for real, and a sent email cannot be recalled. Creator searches and first-time profile views use your Innex plan's allowance.
 
 A plugin is a remote data connection plus a usage guide (a Skill) that tells the assistant how to use it well. You sign in once in your browser and click Allow, with no key to copy.
 
@@ -94,7 +94,7 @@ Same as above with the plugin name `innex` in place of `innex-base`, and `plugin
 Please read https://innexai.ai/help/plugins-innex.md and install the Innex plugin for me as its "Claude Code" section describes. Tell me when I need to sign in.
 ```
 
-At sign-in, pick the team the assistant may use, then click Allow. The assistant can reach only that team; to switch, sign in again and pick another.
+At sign-in, pick the team the assistant may use, then click Allow. The assistant works in one team at a time; to use another of your teams, ask it to switch, or sign in again and pick that one.
 
 ## Sign in
 
