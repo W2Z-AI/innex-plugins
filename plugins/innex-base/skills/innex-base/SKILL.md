@@ -31,7 +31,7 @@ Reply in the user's language. Talk in plain words ("connect Innex Base", "sign i
 
 ## Tools
 
-Twelve data tools, each with a required `platform` argument (`tiktok`, `youtube`, `instagram` or `x`), plus the free `get_account_usage`. Credit figures are December 2026 list prices; the current prices are in each operation's `x-credit-cost` in https://base.innexai.ai/openapi.json.
+Twelve data tools, each with a required `platform` argument (`tiktok`, `youtube`, `instagram` or `x`), plus `instagram_get_creator_country` and the free `get_account_usage` (no `platform`). Credit figures are December 2026 list prices; the current prices are in each operation's `x-credit-cost` in https://base.innexai.ai/openapi.json.
 
 | Tool | What it does | Credit |
 |---|---|---|
@@ -40,20 +40,22 @@ Twelve data tools, each with a required `platform` argument (`tiktok`, `youtube`
 | `find_creator` | Handle, @handle or profile URL to a profile (includes `id`) | 10 (see below) |
 | `get_creator` | Profile by creator ID | 10 (see below) |
 | `get_creator_email` | A creator's contact emails, their own first; only when the user asks for contact details | 100, only if found |
+| `instagram_get_creator_country` | The country of 1-100 Instagram creators: `handles` (handles or profile links), `ids`, or both | 5 per creator that gets one |
 | `list_creator_posts` | Recent posts with views, likes, comments, shares, saves | 10 |
 | `get_creator_content_stats` | Posting cadence, median views / likes / comments, engagement over the latest 30 posts | 10 |
-| `get_creator_growth` | Follower change over 7 / 30 / 90 days | 10 |
-| `get_creator_history` | One point per crawled day, `days` 1-180 | 10-60 (see below) |
+| `get_creator_growth` | Follower change over 7 / 30 / 90 days | 30 |
+| `get_creator_history` | One point per crawled day, `days` 1-180 | 10-180 (see below) |
 | `get_post` | Current numbers of one post | 10 |
-| `get_post_growth` | View change over 7 / 30 / 90 days | 10 |
-| `get_post_history` | Numbers of one post per crawled day, `days` 1-180 | 10-60 (see below) |
+| `get_post_growth` | View change over 7 / 30 / 90 days | 30 |
+| `get_post_history` | Numbers of one post per crawled day, `days` 1-180 | 10-180 (see below) |
 | `get_account_usage` | Balance, wallet status, calls and Credit per tool for the last 7 and 30 days | free |
 
 - IDs are the platform's own: TikTok, Instagram and X use digit strings (X: the numeric user ID and post ID, not the @handle); YouTube creators are `UC...` channel IDs and YouTube posts are 11-character video IDs. Turn handles and links into IDs with `find_creator` first.
 - `find_creator` and `get_creator` return the same profile; once you have one, do not call the other.
 - `find_creator` / `get_creator`: 10, whether the creator is in the library or fetched live from the platform; 5 if a live fetch found nobody. Live lookups are limited to 100 per account per UTC day.
-- The two history tools charge by the daily points returned: 1 Credit per 3 points, at least 10, at most 60. Estimate `days` / 3 rounded up, at least 10 (90 days: at most 30). More than 180 days is refused, free.
+- The two history tools charge by the daily points returned: 1 Credit per point, at least 10, at most 180. Estimate `days`, at least 10 (90 days: at most 90). More than 180 days is refused, free.
 - `get_creator_email`: 100 only when at least one email comes back. An empty list and a creator not in the library are free. The same creator is charged again on every call. An account can buy 1,000 per calendar month (UTC).
+- `instagram_get_creator_country`: a creator without a country is free, and `reason` says why. `input` is what was sent; `id` and `handle` are the account's real ones, so a different `handle` means it has been renamed. When the reason asks to try again, send only those again.
 - X differs: no live lookup (a creator not in the library is not found, free), no `find_similar_creators` (free 422), and in post numbers comments = replies, shares = reposts, saves = bookmarks. An X creator's `likes`, `views` and usually `country` are null: unknown, not 0.
 - Only successful calls with data are charged. Empty results and errors are free, except the 5 above.
 - US$1 = 1,000 Credit, so 10 Credit = $0.01 and 50 Credit = $0.05.
@@ -64,7 +66,7 @@ Twelve data tools, each with a required `platform` argument (`tiktok`, `youtube`
 
 **Find look-alikes**: `find_creator` for the seed's `id` (skip if you have it), then `find_similar_creators` with `ids` (1-10) and the same optional filters, `limit` up to 100 for the same price. A creator found live (`source` = `live`) is not yet in the look-alike index and returns not found (free): say the creator is too new for look-alikes and suggest another seed.
 
-**Vet a creator**: `find_creator` or `get_creator`, then `get_creator_content_stats`, `get_creator_growth`, and `list_creator_posts` (`limit` 10-20). About 40 Credit. `engagement_rate` is the median of per-post (likes + comments) / views, not a share of followers; say so when comparing. A live-fetched creator has no history: growth and history come back empty (free); write "history not available", never invent it. Growth needs at least 2 data points in its window; null means unknown, not 0. A first live lookup can take up to about 25 seconds; do not retry it.
+**Vet a creator**: `find_creator` or `get_creator`, then `get_creator_content_stats`, `get_creator_growth`, and `list_creator_posts` (`limit` 10-20). About 60 Credit. `engagement_rate` is the median of per-post (likes + comments) / views, not a share of followers; say so when comparing. A live-fetched creator has no history: growth and history come back empty (free); write "history not available", never invent it. Growth needs at least 2 data points in its window; null means unknown, not 0. A first live lookup can take up to about 25 seconds; do not retry it.
 
 **Track change over time**: `get_creator_history` or `get_post_history` with the `days` you need (one call for 90 days, not nine); use the `*_growth` tools for a one-line summary. History goes back 180 days at most.
 
